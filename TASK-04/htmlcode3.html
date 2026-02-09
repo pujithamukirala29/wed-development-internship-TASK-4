@@ -1,0 +1,55 @@
+<html>
+  <head>
+    <title>PRODUCT PAGE</title>
+    <link rel="stylesheet" href="csscode3.css">
+    <script src="jscode3.js"></script>
+  </head>
+  <body>
+    <center>
+      <div class="id">
+        <h1><u>PRODUCTS</u></h1>
+        <section id="products">
+          <select class="brand" onchange="filterProducts(this.value)">
+            <option value="all">all</option>
+            <option value="electronics">electronics</option>
+            <option value="fashion">fashion</option>
+          </select>
+          <select onchange="sortProducts(this.value)" class="rating">
+            <option value="all">sort by</option>
+            <option value="price">price low to high</option>
+            <option value="rating">rating high to low</option>
+          </select>
+          <div id="productList"></div>
+        </section>
+        <br><br><br>
+        <table id="product-table">
+          <tr>
+            <td>
+              <main data-category="electronics" data-price="15000" data-rating="4.5">
+                <img src="https://images.philips.com/is/image/PhilipsConsumer/32PFL3501_F8-IMS-es_CO?$jpglarge$&wid=1250">
+                <br><b>Television<br></b>₹15,000💰<br> ⭐4.5<br>
+              </main>
+            </td>
+            <td>
+              <main data-category="electronics" data-price="60000" data-rating="4.8">
+                <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6437/6437580ld.jpg"><br> <b>💻LAPTOP</b><br>₹60,000💰<br> ⭐4.8<br>
+              </main>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <main data-category="fashion" data-price="600" data-rating="4.0">
+                <img src="https://th.bing.com/th/id/OPAC.0QiuJAiyxVbi6g474C474?w=592&h=550&o=5&dpr=1.3&pid=21.1"><br><b>Sarees<br></b>₹600💰<br> ⭐4.0
+              </main>
+            </td>
+            <td>
+              <main data-category="fashion" data-price="1000" data-rating="4.2">
+                <img src="https://images.pexels.com/photos/19090/pexels-photo.jpg?cs=srgb&dl=pexels-webdonut-19090.jpg&fm=jpg"><br><b>🥾SHOES</b><br>₹1,000💰<br> ⭐4.2<br>
+              </main>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </center>
+  </body>
+</html>

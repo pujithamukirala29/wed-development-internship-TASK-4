@@ -1,0 +1,54 @@
+body{
+    background-color:whitesmoke;
+}
+h1{
+    background-color:hsla(327, 80%, 79%, 0.286);
+    height:70px;
+    width:700px;
+    border-radius:10px;
+    border:null;
+    align-content: center;
+    font-family: 'Segoe UI';
+}
+div{
+    background-color:rgb(201, 223, 223);
+    height:150px;
+    width:700px;
+    border-radius:10px;
+    border:null;
+    align-content: center;
+    font-family:"Arial";
+}
+main{
+    background-color:rgb(227, 227, 223);
+    height:130px;
+    width:700px;
+    border-radius:10px;
+    border:null;
+    padding:5px;
+    font-family:"Arial";
+}
+.about{
+    color:rgb(153, 153, 185)
+}
+.work{
+    background-color:rgb(236, 228, 213);
+    height:150px;
+    width:700px;
+    border-radius:10px;
+    border:null;
+    padding:5px;
+    font-family:"Arial";
+
+}
+.contact{
+     background-color:rgb(188, 228, 228);
+    height:100px;
+    width:700px;
+    border-radius:10px;
+    border:null;
+    padding:5px;
+    font-family:"Arial";
+
+}
+
